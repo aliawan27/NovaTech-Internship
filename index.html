@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internship Form - Novatech</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <header class="headercontainer">
+        <h1 style="font-size: 2.5em;">
+            <img src="assets/images/logo.png" alt="TechNova Logo" width="150" height="150" align="middle"
+                style="vertical-align: middle; margin-right: 20px;">
+            TechNova Solutions
+        </h1>
+
+        <nav>
+            <a href="#home">Home</a> |
+            <a href="#domains">Domains</a> |
+            <a href="#apply">Apply</a> |
+            <a href="#location">Office</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <main class="bodycontainer">
+
+        <section id="home">
+            <h2>Welcome to TechNova Solutions!</h2>
+            <p> We believe that the future of technology lies in the hands of passionate, curious, and driven minds like
+                yours. Our Summer Internship Program is designed to give you hands-on experience, mentorship from
+                industry experts, and the opportunity to work on real-world projects that make a difference. Whether
+                you're a coder, a designer, or an aspiring security specialist, we are excited to see the unique
+                perspective you can bring to our team. Take the first step in your professional journey and apply today!
+            </p>
+
+        </section>
+
+        <br>
+        <div class="infocontainer">
+            <section id="domains">
+                <h3>Internship Domains </h3>
+                <p>We offer internships in the following domains:
+
+                </p>
+
+                <table border="4">
+
+
+                    <thead>
+                        <tr>
+                            <th>Domain</th>
+                            <th>Duration</th>
+                            <th>Stipend</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Web Development</td>
+                            <td>3 months</td>
+                            <td>$2000/month</td>
+                        </tr>
+                        <tr>
+                            <td>Mobile App Development</td>
+                            <td>3 months</td>
+                            <td>$2500/month</td>
+                        </tr>
+                        <tr>
+                            <td>AI</td>
+                            <td>3 months</td>
+                            <td>$3000/month</td>
+                        </tr>
+                        <tr>
+                            <td>Cybersecurity</td>
+                            <td>3 months</td>
+                            <td>$3000/month</td>
+                        </tr>
+                        <tr>
+                            <td>UI/UX Design</td>
+                            <td>3 months</td>
+                            <td>$3500/month</td>
+                        </tr>
+                    </tbody>
+
+
+                </table>
+            </section>
+
+            <section id="location">
+                <h3>Office Location</h3>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d106262.67615109896!2d72.90793418884279!3d33.664710859580666!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38df951ee1224ea3%3A0xb97d093a7f485fcd!2sNOVA%20Pakistan!5e0!3m2!1sen!2s!4v1784109325097!5m2!1sen!2s"
+                    width="100%" height="260px" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </section>
+
+        </div>
+        <section id="apply">
+
+            <form method="post">
+                <h3>Internship Application Form</h3>
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="fullname" placeholder="e.g., John Doe"
+                        required>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="e.g., john.doe@example.com"
+                        required>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+                    <label for="phone">Phone Number:</label>
+                    <input type="number" id="phone" name="phone" placeholder="e.g., 123456789" required><br><br>
+
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="dob">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+                    <label for="gender">Gender:</label>
+                    <input type="radio" id="male" name="gender" value="male" required>
+                    <label for="male">Male </label>
+                    <input type="radio" id="female" name="gender" value="female" required>
+                    <label for="female">Female </label><br>
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Education</legend>
+
+                    <label for="university">University:</label>
+                    <input type="text" id="university" name="university"
+                        placeholder="e.g., University of Engineering and Technology"
+                        required>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+                    <label for="degree">Degree:</label>
+                    <input type="text" id="degree" name="degree"
+                        placeholder="e.g., Bachelor of Science in Computer Science"
+                        required>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+                    <label for="Semester">Semester:</label>
+                    <select id="Semester" name="Semester" required>
+                        <option value="" disabled selected>-- Select an option --</option>
+                        <option value="1st">1st</option>
+                        <option value="2nd">2nd</option>
+                        <option value="3rd">3rd</option>
+                        <option value="4th">4th</option>
+                        <option value="5th">5th</option>
+                        <option value="6th">6th</option>
+                    </select>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+                    <label for="cgpa">CGPA:</label>
+                    <input type="number" id="cgpa" name="cgpa" step="0.01" min="0" max="4" placeholder="e.g., 3.5"
+                        required><br>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Technical Skills</legend>
+                    <input type="checkbox" id="cpp" name="cpp" required>
+                    <label for="cpp">C++</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <input type="checkbox" id="python" name="python" required>
+                    <label for="python">Python</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <input type="checkbox" id="java" name="java" required>
+                    <label for="java">Java</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <input type="checkbox" id="javascript" name="javascript" required>
+                    <label for="javascript">JavaScript</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <label for="other">Other:</label>
+                    <input type="text" id="other" name="other" placeholder="e.g., Machine Learning" required><br>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Internship Preferences</legend>
+                    <label for="internship">Choose your
+                        preference:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <input type="radio" id="web_development" name="internship" value="web_development" required>
+                    <label for="web_development">Web Development</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <input type="radio" id="app_development" name="internship" value="app_development" required>
+                    <label for="app_development">Mobile App
+                        Development</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <input type="radio" id="ai" name="internship" value="ai" required>
+                    <label for="ai">AI</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <input type="radio" id="cybersecurity" name="internship" value="cybersecurity" required>
+                    <label for="cybersecurity">Cybersecurity</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <input type="radio" id="ui_ux" name="internship" value="ui_ux" required>
+                    <label for="ui_ux">UI/UX Design</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+
+
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Experience</legend>
+                    <label for="experience">Do you have any prior experience in the chosen
+                        domain?</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <input type="radio" id="experience_no" name="experience" value="no" required>
+                    <label for="experience_no">No</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <input type="radio" id="experience_yes" name="experience" value="yes" required>
+                    <label for="experience_yes">Yes</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <label for="experience_details">If yes, please provide details:</label>&nbsp;&nbsp;&nbsp;
+                    <textarea id="experience_details" name="experience_details" rows="1" cols="30"
+                        placeholder="Describe your experience here..."></textarea>
+                    <br><br>
+
+                    <label for="portfolio">Portfolio or GitHub URL:</label>
+                    <input type="url" id="portfolio" name="portfolio" placeholder="https://github.com/yourusername"
+                        required>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Resume</legend>
+                    <label for="resume">Upload your resume (Only .pdf and .doc files are
+                        allowed):</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <input type="file" id="resume" name="resume" accept="application/pdf, application/msword" required>
+
+                    <br>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>About Yourself</legend>
+                    <p>Tell us a bit about yourself and why you want to join our internship program.</p>
+                    <textarea id="about" name="about" rows="6" cols="50" placeholder="Write here." required></textarea>
+
+                </fieldset>
+
+                <br>
+
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">
+                    I agree that I filled in all the required fields to the best of my knowledge and nothing is false or
+                    misleading.
+                </label>
+
+                <br><br>
+
+                <button type="submit">Submit Application</button>
+
+            </form>
+        </section>
+
+        <br>
+
+    </main>
+    <footer class="footercontainer">
+        <section id="contact">
+            <h3>Contact Us</h3>
+            <p>Email: info@novatech.com</p>
+            <p>Phone: +92 123 4567890</p>
+        </section>
+        <p>&copy; 2024 Novatech. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
