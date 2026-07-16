@@ -53,3 +53,6 @@ This is a **learning/practice project**, not a production-ready website. Some th
 ---
 
 Made while learning front-end basics, one small project at a time. 🚀
+
+## Website
+https://nova-tech-internship.vercel.app/
